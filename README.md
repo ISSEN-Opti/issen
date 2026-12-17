@@ -9,3 +9,7 @@
 
 ## 📥 Descarga
 Bajá la última versión desde [Releases](../../releases/latest).
+
+## Licencia
+
+Software propietario de código cerrado. Este repositorio solo distribuye los instaladores y actualizaciones oficiales; el código fuente no se publica. Ver [LICENSE](LICENSE).
